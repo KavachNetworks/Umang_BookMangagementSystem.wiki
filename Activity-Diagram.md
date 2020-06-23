@@ -1,0 +1,1 @@
+This is the Login Activity Diagram of Book Shop Management System,where admin will be able to login using their username and password.
