@@ -1,0 +1,1 @@
+A data-flow diagram is a way of representing a flow of data through a process or a system.![](https://github.com/KavachNetworks/Umang_BookMangagementSystem/blob/master/DFDDiagramBook.jpg)
