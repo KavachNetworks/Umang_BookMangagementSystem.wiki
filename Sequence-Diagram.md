@@ -1,0 +1,1 @@
+This is the Login Sequence Diagram of Book Shop Management System, where admin will be able to login in their account using their credentials. After login user can manage all the operations on Books, Sales, Publications, Inventory Stocks.![](https://github.com/KavachNetworks/Umang_BookMangagementSystem/blob/master/SequenceDiagramBook.jpg)
