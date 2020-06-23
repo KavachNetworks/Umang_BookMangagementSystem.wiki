@@ -1,0 +1,1 @@
+This use case diagram is a  graphic depiction of interaction among the elements of Book Shop Management System.![](https://github.com/KavachNetworks/Umang_BookMangagementSystem/blob/master/UseCaseDiagramBook.jpg)
