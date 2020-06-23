@@ -1,1 +1,1 @@
-ERD for Book Shop Management System![](https://github.com/KavachNetworks/Umang_BookMangagementSystem/blob/master/E-R%20diagram%20for%20book.jpg)
+ERD for Book Shop Management System![](https://github.com/KavachNetworks/Umang_BookMangagementSystem/blob/master/ERDDiagramBook.jpg)
